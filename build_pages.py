@@ -209,6 +209,7 @@ section.band + section.band{border-top:2px dotted var(--hair)}
 .cold .lede{color:var(--roast-ink2)}
 .fineprint{font-size:.86rem;color:var(--ink2);max-width:64ch}
 .cta-row{display:flex;flex-wrap:wrap;gap:.7rem;margin:1.3rem 0 .2rem}
+a[href^="tel:"]{white-space:nowrap}
 .btn{display:inline-block;background:var(--maple);color:#fff !important;text-decoration:none;font-weight:600;font-size:.95rem;padding:.72rem 1.15rem;border-radius:3px}
 .btn:hover{background:var(--maple-hi);color:#20160f !important}
 .btn.ghost{background:transparent;color:var(--ink) !important;border:1.5px solid var(--ink)}
