@@ -1,0 +1,5 @@
+# Host: lazy-fare-demo.up.railway.app
+User-agent: *
+Allow: /
+
+Sitemap: https://lazy-fare-demo.up.railway.app/sitemap.xml
