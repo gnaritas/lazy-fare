@@ -381,7 +381,7 @@ def build():
     faq = (
         '<section class="band"><div class="wrap faq">'
         '<p class="lab">Good questions</p><h2>Before you drive over</h2>'
-        "<h3>Where exactly are you?</h3><p>10 East Street, East Granby, Connecticut 06083 — the old Craft Artisanal Bakery spot on East Street. We're five minutes off the Windsor Locks side of town.</p>"
+        "<h3>Where exactly are you?</h3><p>10 East Street, East Granby, Connecticut 06083 — the old Craft Artisanal Bakery spot on East Street, in the village.</p>"
         "<h3>Are you open today?</h3><p>We're soft-opening, so the hours move while we settle in. The sure answer is a phone call: "
         '<a href="' + TEL_HREF + '">' + TEL_SHOW + "</a>.</p>"
         "<h3>Do you take reservations?</h3><p>Walk in — it's a cafe. For anything bigger, give us a call first.</p>"
